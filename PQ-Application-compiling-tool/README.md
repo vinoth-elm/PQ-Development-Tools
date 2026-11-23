@@ -34,15 +34,16 @@
    ```bash
    wget -O PQ-compiling_script.sh https://raw.githubusercontent.com/vinoth-elm/PQ-Development-Tools/main/PQ-Application-compiling-tool/PQ-compiling_script.sh
    ```
-5. Change the permission for file.
+5. Copy the script file to the PQ source directory.
+
+6. Change the permission for file.
    ```bash
    sudo chmod a+x PQ-compiling_script.sh
    ```
-6. Run the compilation script:
+7. Run the compilation script:
    ```bash
    ./PQ-compiling_script.sh
    ```
-7. Enter the source code path.
 8. Wait until the compilation process is completed.
 
 9. Check the compilation status:
