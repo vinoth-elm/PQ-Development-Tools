@@ -45,7 +45,7 @@
 6. Run the binary uploading script.
 
    ```bash
-   ./upload-binaries
+   ./upload-binaries.sh
 7. select single or Dual service.
 8. Enter the source path of binaries.
 9. Enter the commit name
