@@ -29,7 +29,7 @@
 2. Log in to Raghu's PC.
 
    ```bash
-   ssh elmpc_ubuntu@192.168.40.136
+   ssh elm_ubuntu@192.168.40.136
 3. Create a directory.
 
    ```bash
