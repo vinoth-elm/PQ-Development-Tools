@@ -51,4 +51,5 @@
 9. Enter the commit name
 10. Wait until the binary files are uploaded successfully to GitHub.
 11. Displays the commit time, commit ID, and commit name.
+    
 **Note:** Verify the commit details in both the local repository and Raghu's GitHub repository.
