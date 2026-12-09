@@ -13,6 +13,8 @@ read ID
 echo -e "Select size\n1.1GB\n2.4GB\n3.8GB"
 read size
 
+echo "size-->$size"
+
 
 if [ $service -eq 1 ]
 then
@@ -44,26 +46,40 @@ sudo  mkdir -p /media/src
 sudo  mkdir -p /home/elm_ubuntu/gen_build
 
 #image size
+echo -e "\nsize--------------->$size"
 cd /home/elm_ubuntu/gen_build
 if [ $size -eq 1 ]
 then
  sudo dd if=/dev/zero of=root.img bs=1M count=0 seek=780
+ echo "size-------------------------------------->$size"
 elif [ $size -eq 2 ]
 then
  sudo dd if=/dev/zero of=root.img bs=1M count=0 seek=3400
-elif [ $size -eq 3]
+ echo "size-------------------------------------->$size"
+elif [ $size -eq 3 ]
 then 
+ echo "size-------------------------------------->$size"
  sudo dd if=/dev/zero of=root.img bs=1M count=0 seek=6800
-else
+else 
  echo "invalid"
 fi
 
 # formating the image...
+#sudo umount /media/dest 2>/dev/null 
+#sudo mkfs.ext4 root.img
+#echo "format"
+
+# Formatting the image...
+
+if mountpoint -q /media/dest; then
+    sudo umount /media/dest
+fi
+
 sudo mkfs.ext4 root.img
 echo "format"
 
 #mount src & dest...
-sudo mount root.img /media/dest 
+sudo mount root.img /media/dest # mount only if it is not already mounted
 cd /home/elm_ubuntu/bkp_vasu/final_rockpis_buildroot/output/images
 sudo mount rootfs.ext4 /media/src
 echo "mount"
