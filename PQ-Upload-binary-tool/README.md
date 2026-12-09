@@ -29,7 +29,7 @@
 2. Download the binary uploading script.
 
    ```bash
-   wget -O upload-binaries.sh https://github.com/vinoth-elm/PQ-Development-Tools/blob/main/PQ-Upload-binary-tool/upload-binaries.sh
+  wget -O upload-binaries.sh https://raw.githubusercontent.com/vinoth-elm/PQ-Development-Tools/main/PQ-Upload-binary-tool/upload-binaries.sh
 3. Copy the shell script into `/usr/bin`.
 
    ```bash
