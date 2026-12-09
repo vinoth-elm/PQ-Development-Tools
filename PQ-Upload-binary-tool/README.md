@@ -26,30 +26,26 @@
 ## 3. Steps to Use It
 
 1. Open the Ubuntu terminal.
-2. Log in to Raghu's PC.
-
-   ```bash
-   ssh elm_ubuntu@192.168.40.136
-3. Create a directory.
-
-   ```bash
-   mkdir <directory_name>
-4. Download the binary uploading script.
+2. Download the binary uploading script.
 
    ```bash
    wget -O upload-binaries.sh https://github.com/vinoth-elm/PQ-Development-Tools/blob/main/PQ-Upload-binary-tool/upload-binaries.sh
-5. Change the permission for the file.
+3. Copy the shell script into `/usr/bin`.
+
+   ```bash
+   sudo cp upload-binaries.sh /usr/bin/
+4. Change the permission for the file.
 
    ```bash
    sudo chmod a+x upload-binaries.sh
-6. Run the binary uploading script.
+5. Run the binary uploading script.
 
    ```bash
-   ./upload-binaries.sh
-7. select single or Dual service.
-8. Enter the source path of binaries.
-9. Enter the commit name
-10. Wait until the binary files are uploaded successfully to GitHub.
-11. Displays the commit time, commit ID, and commit name.
+   upload-binaries.sh
+6. select single or Dual service.
+7. Enter the source path of binaries.
+8. Enter the commit name
+9. Wait until the binary files are uploaded successfully to GitHub.
+10. Displays the commit time, commit ID, and commit name.
     
 **Note:** Verify the commit details in both the local repository and Raghu's GitHub repository.
