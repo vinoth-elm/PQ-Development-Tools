@@ -9,12 +9,12 @@ read -r -p "Enter your choice (1/2): " CHOICE
 # Select GitHub repository and local directory
 case "$CHOICE" in
     1)
-        REPO_URL="https://github.com/Raghu41189/rockpi_binary.git"
+        REPO_URL="https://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@github.com/Raghu41189/rockpi_binary.git"
         REPO_DIR="$HOME/rockpi-binaries"
         GW_BINARY="gwbuild"
         ;;
     2)
-        REPO_URL="https://github.com/Raghu41189/rockpi_Dual_binary.git"
+        REPO_URL="https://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@github.com/Raghu41189/rockpi_Dual_binary.git"
         REPO_DIR="$HOME/rockpi-dual-binaries"
         GW_BINARY="gwbuild-Dual"
         ;;
